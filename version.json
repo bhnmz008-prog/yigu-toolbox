@@ -1,12 +1,12 @@
 {
-    "version":  "3.1.01",
+    "version":  "3.1.02",
     "date":  "2026-12-22",
-    "sha256":  "c45619964a6fd2e3124f7163ebb83e5a6a8f08a4d0faa2c3fec3cbd99bfa4b71",
+    "sha256":  "02770bad32b14a877eba14c886a3ba8455e175bfd398aa4ccb9e5183a012ccdf",
     "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
     "download_urls":  [
-                          "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.01/YiguToolbox.exe",
-                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.01/YiguToolbox.exe",
-                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.01/YiguToolbox.exe"
+                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.02/YiguToolbox.exe",
+                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.02/YiguToolbox.exe",
+                          "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.02/YiguToolbox.exe"
                       ],
-    "changelog":  "1. 新增启动静默检查更新、更新弹窗、多线路国内加速下载与 SHA256 校验热替换。\r\n2. 新增 Mod/皮套大号虚线拖拽安装区、一键清理与恢复第三方 Mod。\r\n3. 新增 527 位武将带声调拼音与 300 字内真实历史讲解。"
+    "changelog":  "1. 窗口标题栏、底栏与程序属性新增作者署名「不喝柠檬汁」。\r\n2. 底栏新增「关于」弹窗，展示作者头像、版本信息与 GitHub 发布主页。\r\n3. 用于验证 v3.1.01 -\u003e v3.1.02 在线自动更新与 SHA256 校验热替换。"
 }
