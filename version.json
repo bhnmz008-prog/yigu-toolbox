@@ -1,0 +1,12 @@
+{
+    "version":  "3.1.01",
+    "date":  "2026-12-22",
+    "sha256":  "c45619964a6fd2e3124f7163ebb83e5a6a8f08a4d0faa2c3fec3cbd99bfa4b71",
+    "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
+    "download_urls":  [
+                          "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.01/YiguToolbox.exe",
+                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.01/YiguToolbox.exe",
+                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.01/YiguToolbox.exe"
+                      ],
+    "changelog":  "1. 新增启动静默检查更新、更新弹窗、多线路国内加速下载与 SHA256 校验热替换。\r\n2. 新增 Mod/皮套大号虚线拖拽安装区、一键清理与恢复第三方 Mod。\r\n3. 新增 527 位武将带声调拼音与 300 字内真实历史讲解。"
+}
