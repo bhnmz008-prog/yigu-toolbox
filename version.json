@@ -1,12 +1,12 @@
 {
-    "version":  "3.1.05",
+    "version":  "3.1.06",
     "date":  "2026-12-22",
     "update_type":  "patch",
-    "patch_sha256":  "14ee0cdad713a65f14dc749102e168ac68396d74469c8c5064955e37f33a4ee0",
+    "patch_sha256":  "5ec167f6b5ff444fb5838e997af27b5389894d31412ec758bed102bfab930880",
     "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
     "patch_urls":  [
-                       "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.05/patch_v3.1.05.zip",
-                       "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.05/patch_v3.1.05.zip"
+                       "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.06/patch_v3.1.06.zip",
+                       "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.06/patch_v3.1.06.zip"
                    ],
-    "changelog":  "1. 全新 iOS 风格动效：按钮升级 60fps 悬停渐变、顶部微高光与按压微弹性缩放。\r\n2. 顶部导航指示条支持 60fps 平滑阻尼滑动，进度条支持缓动过渡动画。\r\n3. 全面采用 Apple 日/夜双色规范（#F2F2F7 / #121216 + iOS 系统蓝绿）。\r\n4. 首版约 200 KB 增量热更新包，1 秒秒速完成升级。"
+    "changelog":  "1. 修复「Mod 扩展库」点击第二栏展开/收起时滚动条跳回顶部的问题。\r\n2. 合并增量热更新器全部修复（PS5.1 路径兼容 + 多线路自动取最高版本）。\r\n3. 完整保留 iOS 60fps 动效与 Apple 双主题配色。"
 }
