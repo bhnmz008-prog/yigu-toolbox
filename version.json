@@ -1,11 +1,12 @@
 {
-    "version":  "3.1.03",
+    "version":  "3.1.04",
     "date":  "2026-12-22",
-    "sha256":  "d16108a6dbad580a3164dfc344cad4ac45d87a864d11385329b3f7ba050cadf3",
+    "update_type":  "full",
+    "sha256":  "2c0c5034fdfe48f9f879832db56a7e943201384cec751d28f4ac84309c7dd01e",
     "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
     "download_urls":  [
-                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.03/YiguToolbox.exe",
-                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.03/YiguToolbox.exe"
+                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.04/YiguToolbox.exe",
+                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.04/YiguToolbox.exe"
                       ],
-    "changelog":  "1. 全新主流安装体验：下载显示实时网速，安装时弹出独立进度动画小窗（三步可视化过渡）。\r\n2. 更新完成后自动重启新版，并弹出「已成功更新至 v3.1.03」完成提示。\r\n3. 彻底移除慢速超时线路，优先走国内实时高速线路，杜绝缓存错配。"
+    "changelog":  "1. 升级为增量热更新引擎（从 v3.1.04 起，后续日常小更新仅需下载约 200 KB 增量包秒速完成）。\r\n2. 放大 Mod 扩展库拖拽区下箭头与折叠区实心三角图标。\r\n3. 更新完成后自动置顶启动新版并弹出完成提示。"
 }
