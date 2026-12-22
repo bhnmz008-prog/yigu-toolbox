@@ -1,12 +1,11 @@
 {
-    "version":  "3.1.02",
+    "version":  "3.1.03",
     "date":  "2026-12-22",
-    "sha256":  "3998decfba4f06cff1ce756d3cb22f30589b906ae6eb7a8dccad4bd17ddfbfea",
+    "sha256":  "d16108a6dbad580a3164dfc344cad4ac45d87a864d11385329b3f7ba050cadf3",
     "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
     "download_urls":  [
-                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.02/YiguToolbox.exe",
-                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.02/YiguToolbox.exe",
-                          "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.02/YiguToolbox.exe"
+                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.03/YiguToolbox.exe",
+                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.03/YiguToolbox.exe"
                       ],
-    "changelog":  "1. 窗口标题栏、底栏与程序属性新增作者署名「不喝柠檬汁」。\r\n2. 底栏新增「关于」弹窗，展示作者头像、版本信息与 GitHub 发布主页。\r\n3. 修复跨盘中文路径自动替换与自动重启问题，优化国内实时更新线路。"
+    "changelog":  "1. 全新主流安装体验：下载显示实时网速，安装时弹出独立进度动画小窗（三步可视化过渡）。\r\n2. 更新完成后自动重启新版，并弹出「已成功更新至 v3.1.03」完成提示。\r\n3. 彻底移除慢速超时线路，优先走国内实时高速线路，杜绝缓存错配。"
 }
