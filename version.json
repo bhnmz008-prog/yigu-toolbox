@@ -1,12 +1,12 @@
 {
-    "version":  "3.1.04",
+    "version":  "3.1.05",
     "date":  "2026-12-22",
-    "update_type":  "full",
-    "sha256":  "2c0c5034fdfe48f9f879832db56a7e943201384cec751d28f4ac84309c7dd01e",
+    "update_type":  "patch",
+    "patch_sha256":  "14ee0cdad713a65f14dc749102e168ac68396d74469c8c5064955e37f33a4ee0",
     "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
-    "download_urls":  [
-                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.04/YiguToolbox.exe",
-                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.04/YiguToolbox.exe"
-                      ],
-    "changelog":  "1. 升级为增量热更新引擎（从 v3.1.04 起，后续日常小更新仅需下载约 200 KB 增量包秒速完成）。\r\n2. 放大 Mod 扩展库拖拽区下箭头与折叠区实心三角图标。\r\n3. 更新完成后自动置顶启动新版并弹出完成提示。"
+    "patch_urls":  [
+                       "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.05/patch_v3.1.05.zip",
+                       "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.05/patch_v3.1.05.zip"
+                   ],
+    "changelog":  "1. 全新 iOS 风格动效：按钮升级 60fps 悬停渐变、顶部微高光与按压微弹性缩放。\r\n2. 顶部导航指示条支持 60fps 平滑阻尼滑动，进度条支持缓动过渡动画。\r\n3. 全面采用 Apple 日/夜双色规范（#F2F2F7 / #121216 + iOS 系统蓝绿）。\r\n4. 首版约 200 KB 增量热更新包，1 秒秒速完成升级。"
 }
