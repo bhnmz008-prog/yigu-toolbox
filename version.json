@@ -1,12 +1,12 @@
 {
-    "version":  "3.1.06",
-    "date":  "2026-12-22",
-    "update_type":  "patch",
-    "patch_sha256":  "5ec167f6b5ff444fb5838e997af27b5389894d31412ec758bed102bfab930880",
+    "version":  "3.1.07",
+    "date":  "2026-12-23",
+    "sha256":  "ae987f956e1e3f101e703761510509c6227a2ead46bbd600de696bdc98fef82e",
     "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
-    "patch_urls":  [
-                       "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.06/patch_v3.1.06.zip",
-                       "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.06/patch_v3.1.06.zip"
-                   ],
-    "changelog":  "1. 修复「Mod 扩展库」点击第二栏展开/收起时滚动条跳回顶部的问题。\r\n2. 合并增量热更新器全部修复（PS5.1 路径兼容 + 多线路自动取最高版本）。\r\n3. 完整保留 iOS 60fps 动效与 Apple 双主题配色。"
+    "download_urls":  [
+                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.07/YiguToolbox.exe",
+                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.07/YiguToolbox.exe",
+                          "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.07/YiguToolbox.exe"
+                      ],
+    "changelog":  "1. 移除「一键装全部内置 Mod」按钮，优化 Mod 扩展库布局。\r\n2. 实用功能 Mod 整体替换为「衣谷功能整合包 v1.1.1（25 合 1，游戏内 MCM 独立开关）」，附完整功能与用法说明。\r\n3. 皮套排障 Mod 替换为实测可用「皮套前置包（Bannerlord.Institute v1.5.6 + YiGuCompat v1.9.0）」，同步更新自动排序规则。\r\n4. 作弊器模块改为一键复制开启/关闭代码（config.cheat_mode 1 / 0），避免游戏切屏暂停导致发送失败。"
 }
