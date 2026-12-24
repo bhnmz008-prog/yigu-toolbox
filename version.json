@@ -1,12 +1,12 @@
 {
-    "version":  "3.1.07",
-    "date":  "2026-12-23",
-    "sha256":  "ae987f956e1e3f101e703761510509c6227a2ead46bbd600de696bdc98fef82e",
-    "release_page":  "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
-    "download_urls":  [
-                          "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.07/YiguToolbox.exe",
-                          "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.07/YiguToolbox.exe",
-                          "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.07/YiguToolbox.exe"
-                      ],
-    "changelog":  "1. 移除「一键装全部内置 Mod」按钮，优化 Mod 扩展库布局。\r\n2. 实用功能 Mod 整体替换为「衣谷功能整合包 v1.1.1（25 合 1，游戏内 MCM 独立开关）」，附完整功能与用法说明。\r\n3. 皮套排障 Mod 替换为实测可用「皮套前置包（Bannerlord.Institute v1.5.6 + YiGuCompat v1.9.0）」，同步更新自动排序规则。\r\n4. 作弊器模块改为一键复制开启/关闭代码（config.cheat_mode 1 / 0），避免游戏切屏暂停导致发送失败。"
+  "version": "3.1.08",
+  "date": "2026-12-24",
+  "sha256": "415dc2c6e885dd525c2c17e2d43dbf17a3899c13ed72c9b64f75056b3402d9ca",
+  "release_page": "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
+  "download_urls": [
+    "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.08/YiguToolbox.exe",
+    "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.08/YiguToolbox.exe",
+    "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.08/YiguToolbox.exe"
+  ],
+  "changelog": "1. 顶部导航改为三等分，选中态使用中性浅灰胶囊，避免与主按钮撞色。\n2. 启动默认打开「Mod 扩展库」页。\n3. 重做「一键修复与配置」「武将剧情图鉴」页面布局，统一圆角输入框、下拉框与复选框。\n4. 默认使用低眩光日间配色，并修正图鉴富文本缩进与历史保护表列宽。"
 }
