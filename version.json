@@ -1,12 +1,13 @@
 {
-  "version": "3.1.08",
-  "date": "2026-12-24",
-  "sha256": "415dc2c6e885dd525c2c17e2d43dbf17a3899c13ed72c9b64f75056b3402d9ca",
+  "version": "3.1.09",
+  "date": "2026-12-25",
+  "update_type": "patch",
+  "patch_sha256": "904782bce82b413f3688693ac1c0e27f1917806908a27b60b8fff4f864f07f16",
   "release_page": "https://github.com/bhnmz008-prog/yigu-toolbox/releases/latest",
-  "download_urls": [
-    "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.08/YiguToolbox.exe",
-    "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.08/YiguToolbox.exe",
-    "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.08/YiguToolbox.exe"
+  "patch_urls": [
+    "https://gh-proxy.com/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.09/patch_v3.1.09.zip",
+    "https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.09/patch_v3.1.09.zip",
+    "https://ghfast.top/https://github.com/bhnmz008-prog/yigu-toolbox/releases/download/v3.1.09/patch_v3.1.09.zip"
   ],
-  "changelog": "1. 顶部导航改为三等分，选中态使用中性浅灰胶囊，避免与主按钮撞色。\n2. 启动默认打开「Mod 扩展库」页。\n3. 重做「一键修复与配置」「武将剧情图鉴」页面布局，统一圆角输入框、下拉框与复选框。\n4. 默认使用低眩光日间配色，并修正图鉴富文本缩进与历史保护表列宽。"
+  "changelog": "1. 内置「衣谷功能整合包」升级至 v1.1.11（24 合 1）：新增 24 战场防崩保护、06 名将定位升级多功能版（百科飞鸽传书 + 站桩自愈修复）、16 NPB 修复开图视角，移除闪退项战前选兵与三国倒爷。\n2. 同步更新整合包详情页、24 项功能说明及全部独立 Mod 冲突编号总表（02 / 06 / 09 / 10 / 16 / 22 / 输入法补丁）。\n3. 默认启用 GitHub Dark Dimmed 夜间模式（#151B23 底色 / #212830 卡片 / #3D444D 细边框 / #4493F8 强调蓝），优化顶部三栏导航选中区分度。\n4. 修复更新下载中无法取消的问题，修正打铁 Mod 排序键名拼写。"
 }
